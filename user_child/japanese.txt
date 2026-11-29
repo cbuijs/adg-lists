@@ -1,9 +1,10 @@
 ! Title: JAPANESE for CTAG "user_child".
-! Version: 1795842917 (Epoch)
+! Version: 1795929317 (Epoch)
 !
 ! Sources:
 !   https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_7_Japanese/filter.txt
 !
+||aads.ascii.jp^$ctag=user_child
 ||ad-count.jp^$ctag=user_child
 ||ad-drop.jp^$ctag=user_child
 ||ad-hatena.com^$ctag=user_child
