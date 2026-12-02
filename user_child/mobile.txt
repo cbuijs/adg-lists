@@ -1,5 +1,5 @@
 ! Title: MOBILE for CTAG "user_child".
-! Version: 1796102112 (Epoch)
+! Version: 1796188517 (Epoch)
 !
 ! Sources:
 !   https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_11_Mobile/filter.txt
@@ -92,6 +92,7 @@
 ||adhitzads.com^$ctag=user_child
 ||adhood.com^$ctag=user_child
 ||adhub.porcino-kinoko.workers.dev^$ctag=user_child
+||adimage.bwton.com^$ctag=user_child
 ||adinfo.tango.me^$ctag=user_child
 ||adition.com^$ctag=user_child
 ||adkmob.com^$ctag=user_child
@@ -219,6 +220,7 @@
 ||advertur.ru^$ctag=user_child
 ||advil.waze.com^$ctag=user_child
 ||advombat.ru^$ctag=user_child
+||adwangmail.com^$ctag=user_child
 ||adx-dre.op.hicloud.com^$ctag=user_child
 ||adx-open-service.youku.com^$ctag=user_child
 ||adx-os.bridgeoos.com^$ctag=user_child
@@ -326,6 +328,7 @@
 ||betrad.com^$ctag=user_child
 ||betsonsport.ru^$ctag=user_child
 ||bi.yeshen.com^$ctag=user_child
+||bid.buluken.com^$ctag=user_child
 ||bidder.a11.vega.aurion11.io^$ctag=user_child
 ||bidjora.com^$ctag=user_child
 ||bidsms.com^$ctag=user_child
