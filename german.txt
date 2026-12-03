@@ -1,5 +1,5 @@
 ! Title: GERMAN for CTAG "user_child".
-! Version: 1796188516 (Epoch)
+! Version: 1796274916 (Epoch)
 !
 ! Sources:
 !   https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_6_German/filter.txt
@@ -42,7 +42,6 @@
 ||generic.gmx.net^$ctag=user_child
 ||generic.web.de^$ctag=user_child
 ||hybrid-prd.ad-prd.s.joyn.de^$ctag=user_child
-||ikjnbvf.de^$ctag=user_child
 ||inv.lapippa.com^$ctag=user_child
 ||jubbie.de^$ctag=user_child
 ||kctag.net^$ctag=user_child

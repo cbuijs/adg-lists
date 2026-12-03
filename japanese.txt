@@ -1,5 +1,5 @@
 ! Title: JAPANESE for CTAG "user_child".
-! Version: 1796188516 (Epoch)
+! Version: 1796274917 (Epoch)
 !
 ! Sources:
 !   https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_7_Japanese/filter.txt
@@ -115,10 +115,8 @@
 ||hmshanyin.com^$ctag=user_child
 ||https-filtering-check.adtidy.org^$ctag=user_child
 ||indexad.net^$ctag=user_child
-||infohimatalk77.net^$ctag=user_child
 ||insiad.com^$ctag=user_child
 ||jobbox-front.mamastar.jp^$ctag=user_child
-||jpvire.com^$ctag=user_child
 ||js.click-plus.net^$ctag=user_child
 ||js.kabutocho-dsp.net^$ctag=user_child
 ||js.medi-8.net^$ctag=user_child
@@ -173,7 +171,6 @@
 ||sokmil-ad.com^$ctag=user_child
 ||ssdsp.smt.docomo.ne.jp^$ctag=user_child
 ||textad.fc2.com^$ctag=user_child
-||thepsusiwho.com^$ctag=user_child
 ||tomonavi.xyz^$ctag=user_child
 ||tracer.jp^$ctag=user_child
 ||track2.cross-system.com^$ctag=user_child
