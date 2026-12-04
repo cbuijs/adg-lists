@@ -1,5 +1,5 @@
 ! Title: RUSSIAN for CTAG "user_child".
-! Version: 1796274917 (Epoch)
+! Version: 1796361318 (Epoch)
 !
 ! Sources:
 !   https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_1_Russian/filter.txt
@@ -434,6 +434,7 @@
 ||status.kino-dom.org^$ctag=user_child
 ||streetuptowind.com^$ctag=user_child
 ||stteeruptowind.com^$ctag=user_child
+||studiodesigner.pro^$ctag=user_child
 ||suprion.ru^$ctag=user_child
 ||sur-navigator.srv43.ru^$ctag=user_child
 ||sur.auto43.srv43.ru^$ctag=user_child

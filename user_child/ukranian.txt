@@ -1,5 +1,5 @@
 ! Title: UKRANIAN for CTAG "user_child".
-! Version: 1796274922 (Epoch)
+! Version: 1796361322 (Epoch)
 !
 ! Sources:
 !   https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_23_Ukrainian/filter.txt
@@ -321,6 +321,7 @@
 ||stat.hdvbua.pro^$ctag=user_child
 ||streetuptowind.com^$ctag=user_child
 ||stteeruptowind.com^$ctag=user_child
+||studiodesigner.pro^$ctag=user_child
 ||suprion.ru^$ctag=user_child
 ||surfy.space^$ctag=user_child
 ||svarogonil.link^$ctag=user_child
