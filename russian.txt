@@ -1,5 +1,5 @@
 ! Title: RUSSIAN for CTAG "user_child".
-! Version: 1796361318 (Epoch)
+! Version: 1796447721 (Epoch)
 !
 ! Sources:
 !   https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_1_Russian/filter.txt
@@ -42,6 +42,7 @@
 ||ad.erkiss.club^$ctag=user_child
 ||ad.hutor.ru^$ctag=user_child
 ||ad.iplayer.org^$ctag=user_child
+||ad.mail.ru^$ctag=user_child
 ||ad.megapeer.ru^$ctag=user_child
 ||ad.tehno-rating.ru^$ctag=user_child
 ||ad.topwar.ru^$ctag=user_child
