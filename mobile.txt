@@ -1,5 +1,5 @@
 ! Title: MOBILE for CTAG "user_child".
-! Version: 1796793317 (Epoch)
+! Version: 1796879718 (Epoch)
 !
 ! Sources:
 !   https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_11_Mobile/filter.txt
@@ -662,6 +662,7 @@
 ||opt8.co^$ctag=user_child
 ||os.scmpacdn.com^$ctag=user_child
 ||other.appcpi.net^$ctag=user_child
+||otidapi.com^$ctag=user_child
 ||p-behacdn.ksmobile.net^$ctag=user_child
 ||p1-lm.adukwai.com^$ctag=user_child
 ||p16-ad.byteoversea.com^$ctag=user_child
