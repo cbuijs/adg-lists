@@ -1,5 +1,5 @@
 ! Title: JAPANESE for CTAG "user_child".
-! Version: 1796966115 (Epoch)
+! Version: 1797052517 (Epoch)
 !
 ! Sources:
 !   https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_7_Japanese/filter.txt
@@ -133,6 +133,7 @@
 ||link-medias.com^$ctag=user_child
 ||linoee.com^$ctag=user_child
 ||liveads.jp^$ctag=user_child
+||lnkx.one^$ctag=user_child
 ||maio.jp^$ctag=user_child
 ||managedweb.net^$ctag=user_child
 ||mbada.nan.co.jp^$ctag=user_child

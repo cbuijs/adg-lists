@@ -1,5 +1,5 @@
 ! Title: SPANISH-PORTUGUESE for CTAG "user_child".
-! Version: 1796966117 (Epoch)
+! Version: 1797052519 (Epoch)
 !
 ! Sources:
 !   https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_9_Spanish/filter.txt
@@ -63,6 +63,7 @@
 ||impreso.elfinanciero.com.mx^$ctag=user_child
 ||landings.hopghpfa.com^$ctag=user_child
 ||landings.zcoptry.com^$ctag=user_child
+||latgw.fun^$ctag=user_child
 ||mathilde-ads.com^$ctag=user_child
 ||navdmp.com^$ctag=user_child
 ||otzads.net^$ctag=user_child
