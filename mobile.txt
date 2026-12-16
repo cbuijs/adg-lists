@@ -1,5 +1,5 @@
 ! Title: MOBILE for CTAG "user_child".
-! Version: 1797311717 (Epoch)
+! Version: 1797398115 (Epoch)
 !
 ! Sources:
 !   https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_11_Mobile/filter.txt
@@ -698,6 +698,7 @@
 ||prod.cm.publishers.advertising.a2z.com^$ctag=user_child
 ||projecta-common-1258344701.file.myqcloud.com^$ctag=user_child
 ||promo-images.ttpsdk.info^$ctag=user_child
+||promo.psvgamestudio.com^$ctag=user_child
 ||promoted.sndcdn.com^$ctag=user_child
 ||promoted.soundcloud.com^$ctag=user_child
 ||promotion-en.xmeye.net^$ctag=user_child
