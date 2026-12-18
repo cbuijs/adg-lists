@@ -1,5 +1,5 @@
 ! Title: MOBILE for CTAG "user_child".
-! Version: 1797484519 (Epoch)
+! Version: 1797570920 (Epoch)
 !
 ! Sources:
 !   https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_11_Mobile/filter.txt
@@ -258,6 +258,7 @@
 ||api.bridgeoos.com^$ctag=user_child
 ||api.brs.intl.miui.com^$ctag=user_child
 ||api.fusepowered.com^$ctag=user_child
+||api.haobird.site^$ctag=user_child
 ||api.itpub.cloud^$ctag=user_child
 ||api.kickoffo.site^$ctag=user_child
 ||api.mediation.amberweather.com^$ctag=user_child
@@ -576,6 +577,7 @@
 ||mediation.goog^$ctag=user_child
 ||mediation.unity3d.com^$ctag=user_child
 ||meendocash.com^$ctag=user_child
+||meta.rtb.hurelax.com^$ctag=user_child
 ||metamx.com^$ctag=user_child
 ||mgage.com^$ctag=user_child
 ||mi.gdt.qq.com^$ctag=user_child
