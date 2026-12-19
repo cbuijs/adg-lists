@@ -1,5 +1,5 @@
 ! Title: MOBILE for CTAG "user_child".
-! Version: 1797570920 (Epoch)
+! Version: 1797657325 (Epoch)
 !
 ! Sources:
 !   https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_11_Mobile/filter.txt
@@ -257,6 +257,7 @@
 ||api.appnxt.net^$ctag=user_child
 ||api.bridgeoos.com^$ctag=user_child
 ||api.brs.intl.miui.com^$ctag=user_child
+||api.fanzz.tech^$ctag=user_child
 ||api.fusepowered.com^$ctag=user_child
 ||api.haobird.site^$ctag=user_child
 ||api.itpub.cloud^$ctag=user_child
@@ -341,6 +342,7 @@
 ||blueduckredapple.com^$ctag=user_child
 ||boostads.net^$ctag=user_child
 ||brealtime.com^$ctag=user_child
+||bridge.beteen.tech^$ctag=user_child
 ||bstgms4y.com^$ctag=user_child
 ||bstream.channelcom.tech^$ctag=user_child
 ||bu1.duba.com^$ctag=user_child
@@ -565,6 +567,7 @@
 ||madnet.ru^$ctag=user_child
 ||mads.amazon.com^$ctag=user_child
 ||manage.com^$ctag=user_child
+||manartrol.online^$ctag=user_child
 ||marketing.mangacopy.com^$ctag=user_child
 ||maticooads.com^$ctag=user_child
 ||matrix.dailyinnovation.biz^$ctag=user_child
@@ -647,6 +650,8 @@
 ||novostimira.biz^$ctag=user_child
 ||noxagile.duapp.com^$ctag=user_child
 ||numbers.md^$ctag=user_child
+||nuyila-nvp.maraz.tech^$ctag=user_child
+||nvskydaro.run^$ctag=user_child
 ||nycp-hlb.dvgtm.akadns.net^$ctag=user_child
 ||ob.leap.app^$ctag=user_child
 ||oconner.biz^$ctag=user_child
@@ -655,6 +660,7 @@
 ||offerwall.yandex.net^$ctag=user_child
 ||ogads-pa.clients6.google.com^$ctag=user_child
 ||onlineapi.youappi.com^$ctag=user_child
+||ontontors.com^$ctag=user_child
 ||open.e.kuaishou.cn^$ctag=user_child
 ||open.e.kuaishou.com^$ctag=user_child
 ||open.isnssdk.com^$ctag=user_child
@@ -677,6 +683,7 @@
 ||parrot-flow.com^$ctag=user_child
 ||partnerearning.com^$ctag=user_child
 ||pasta.esfile.duapps.com^$ctag=user_child
+||pavirobe.run^$ctag=user_child
 ||perf-events.cloud.unity3d.com^$ctag=user_child
 ||pflexads.com^$ctag=user_child
 ||pgdt.gtimg.cn^$ctag=user_child
@@ -726,6 +733,7 @@
 ||rayjump.com^$ctag=user_child
 ||redtram.com^$ctag=user_child
 ||reqde.sooplive.com^$ctag=user_child
+||res.xmoky.tech^$ctag=user_child
 ||restartad.com^$ctag=user_child
 ||reward-api.csjplatform.com^$ctag=user_child
 ||richlifeads.ru^$ctag=user_child
@@ -771,6 +779,7 @@
 ||skadsdk.appsflyer.com^$ctag=user_child
 ||skt-asum.com^$ctag=user_child
 ||smilered.com^$ctag=user_child
+||sober.hely.tech^$ctag=user_child
 ||socdm.com^$ctag=user_child
 ||sonicsads.com^$ctag=user_child
 ||sonobi.com^$ctag=user_child
