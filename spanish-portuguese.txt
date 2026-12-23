@@ -1,5 +1,5 @@
 ! Title: SPANISH-PORTUGUESE for CTAG "user_child".
-! Version: 1797916517 (Epoch)
+! Version: 1798002918 (Epoch)
 !
 ! Sources:
 !   https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_9_Spanish/filter.txt
@@ -57,6 +57,7 @@
 ||estadisticas.lanacion.com.ar^$ctag=user_child
 ||estaticos.soitu.es^$ctag=user_child
 ||flogs.orange.es^$ctag=user_child
+||fond-appointment.com^$ctag=user_child
 ||gyh1lh20owj.ru^$ctag=user_child
 ||hilariouszinc.com^$ctag=user_child
 ||https-filtering-check.adtidy.org^$ctag=user_child
