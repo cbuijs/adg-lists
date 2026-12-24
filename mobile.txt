@@ -1,5 +1,5 @@
 ! Title: MOBILE for CTAG "user_child".
-! Version: 1798002916 (Epoch)
+! Version: 1798089317 (Epoch)
 !
 ! Sources:
 !   https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_11_Mobile/filter.txt
@@ -137,6 +137,7 @@
 ||ads-proxy-aka.prod.bo.canal.canalplustech.pro^$ctag=user_child
 ||ads-resources.waze.com^$ctag=user_child
 ||ads-router-noneu.truecaller.com^$ctag=user_child
+||ads-sams.roocdn.com^$ctag=user_child
 ||ads-sdk.mattel163.com^$ctag=user_child
 ||ads-sdk.nianticlabs.com^$ctag=user_child
 ||ads-segment-profile-noneu.truecaller.com^$ctag=user_child
