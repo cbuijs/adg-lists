@@ -1,5 +1,5 @@
 ! Title: MOBILE for CTAG "user_child".
-! Version: 1798175718 (Epoch)
+! Version: 1798262115 (Epoch)
 !
 ! Sources:
 !   https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_11_Mobile/filter.txt
@@ -18,6 +18,7 @@
 ||abtest.mistat.xiaomi.com^$ctag=user_child
 ||abtest.swrve.com^$ctag=user_child
 ||acdn.newshuntads.com^$ctag=user_child
+||acobt.tech^$ctag=user_child
 ||activity.browser.intl.miui.com^$ctag=user_child
 ||ad-api.ehawk.com^$ctag=user_child
 ||ad-api.maxnapps.com^$ctag=user_child
@@ -27,6 +28,9 @@
 ||ad-creatives-public.commondatastorage.googleapis.com^$ctag=user_child
 ||ad-ettoday.cdn.hinet.net^$ctag=user_child
 ||ad-files.classting.com^$ctag=user_child
+||ad-host-backup-america.oss-us-west-1.aliyuncs.com^$ctag=user_child
+||ad-host-backup-asia.oss-ap-southeast-1.aliyuncs.com^$ctag=user_child
+||ad-host-backup-europe.oss-eu-central-1.aliyuncs.com^$ctag=user_child
 ||ad-splash-tracking.hktvmall.com^$ctag=user_child
 ||ad-splash.hktvmall.com^$ctag=user_child
 ||ad-x.co.uk^$ctag=user_child
@@ -380,6 +384,7 @@
 ||chartboost.com^$ctag=user_child
 ||chartboosts.com^$ctag=user_child
 ||chavoads.com^$ctag=user_child
+||cizaa.tech^$ctag=user_child
 ||cl-ad.x-flow.app^$ctag=user_child
 ||client.midosoo.com^$ctag=user_child
 ||clk.taptica.com^$ctag=user_child
@@ -387,6 +392,7 @@
 ||cls.vrvm.com^$ctag=user_child
 ||cmshow.gtimg.cn^$ctag=user_child
 ||common.duapps.com^$ctag=user_child
+||companinons.site^$ctag=user_child
 ||comscore.com^$ctag=user_child
 ||config.inmobi.com^$ctag=user_child
 ||config.tremorhub.com^$ctag=user_child
@@ -395,6 +401,7 @@
 ||contextualadv.com^$ctag=user_child
 ||cp.pushwoosh.com^$ctag=user_child
 ||cpactions.com^$ctag=user_child
+||cpmmax.site^$ctag=user_child
 ||cpmstar.com^$ctag=user_child
 ||crispadvertising.com^$ctag=user_child
 ||criteo.com^$ctag=user_child
@@ -410,6 +417,7 @@
 ||ctl.buyt.in^$ctag=user_child
 ||ctv-ads.api.leiniao.com^$ctag=user_child
 ||d.kugou.com^$ctag=user_child
+||d10sbd116h2zht.cloudfront.net^$ctag=user_child
 ||d19xf4taj229i8.cloudfront.net^$ctag=user_child
 ||d1tru86qrby720.cloudfront.net^$ctag=user_child
 ||d239g0z67jcted.cloudfront.net^$ctag=user_child
@@ -427,6 +435,7 @@
 ||datk.bridgeoos.com^$ctag=user_child
 ||deapi.sooplive.com^$ctag=user_child
 ||debojuagug1sf.cloudfront.net^$ctag=user_child
+||deepads.ru^$ctag=user_child
 ||delivery-cdn-cf.adswizz.com^$ctag=user_child
 ||dev.appboy.com^$ctag=user_child
 ||displayio.cloud^$ctag=user_child
@@ -495,6 +504,7 @@
 ||h5.isnssdk.com^$ctag=user_child
 ||ha-api.pushwoosh.com^$ctag=user_child
 ||hellay.net^$ctag=user_child
+||hely.tech^$ctag=user_child
 ||holder.com.ua^$ctag=user_child
 ||hotapi-va.isnssdk.com^$ctag=user_child
 ||houseads.ttpsdk.info^$ctag=user_child
@@ -587,6 +597,7 @@
 ||mi.gdt.qq.com^$ctag=user_child
 ||mimicromax.com^$ctag=user_child
 ||mintegral.com^$ctag=user_child
+||miskyc.tech^$ctag=user_child
 ||mixadvert.com^$ctag=user_child
 ||mmp-api.itpub.cloud^$ctag=user_child
 ||mmp001.scalemonk.com^$ctag=user_child
@@ -660,6 +671,8 @@
 ||offerwall-adnative.com^$ctag=user_child
 ||offerwall.yandex.net^$ctag=user_child
 ||ogads-pa.clients6.google.com^$ctag=user_child
+||okvmm.tech^$ctag=user_child
+||onegg.site^$ctag=user_child
 ||onlineapi.youappi.com^$ctag=user_child
 ||ontontors.com^$ctag=user_child
 ||open.e.kuaishou.cn^$ctag=user_child
@@ -685,6 +698,7 @@
 ||partnerearning.com^$ctag=user_child
 ||pasta.esfile.duapps.com^$ctag=user_child
 ||pavirobe.run^$ctag=user_child
+||pckqac.tech^$ctag=user_child
 ||perf-events.cloud.unity3d.com^$ctag=user_child
 ||pflexads.com^$ctag=user_child
 ||pgdt.gtimg.cn^$ctag=user_child
@@ -769,6 +783,7 @@
 ||servedby.o2.co.uk^$ctag=user_child
 ||serveraddr.service.kugou.com^$ctag=user_child
 ||service-ad-image-ga.prd.pluto.tv^$ctag=user_child
+||service-ads-api.tver.jp^$ctag=user_child
 ||sessionm.com^$ctag=user_child
 ||shareasale.com^$ctag=user_child
 ||sharethrough.com^$ctag=user_child
@@ -780,7 +795,6 @@
 ||skadsdk.appsflyer.com^$ctag=user_child
 ||skt-asum.com^$ctag=user_child
 ||smilered.com^$ctag=user_child
-||sober.hely.tech^$ctag=user_child
 ||socdm.com^$ctag=user_child
 ||sonicsads.com^$ctag=user_child
 ||sonobi.com^$ctag=user_child
@@ -806,6 +820,7 @@
 ||static.timetreeads.com^$ctag=user_child
 ||staticcc.com^$ctag=user_child
 ||stream.spongead.com^$ctag=user_child
+||successwe.site^$ctag=user_child
 ||sumatoad.com^$ctag=user_child
 ||supersonicads-a.akamaihd.net^$ctag=user_child
 ||supersonicads.com^$ctag=user_child
@@ -847,15 +862,16 @@
 ||tnc16-useast1a.isnssdk.com^$ctag=user_child
 ||togothermany.com^$ctag=user_child
 ||tonefuse.com^$ctag=user_child
+||topnotchs.tech^$ctag=user_child
 ||toponadss.com^$ctag=user_child
 ||tpbid.com^$ctag=user_child
-||tr.acobt.tech^$ctag=user_child
 ||trackimpression.com^$ctag=user_child
 ||tracking.applift.com^$ctag=user_child
 ||tradplusad.com^$ctag=user_child
 ||trafmag.com^$ctag=user_child
 ||traktum.com^$ctag=user_child
 ||trc.taboola.com^$ctag=user_child
+||trk.appleads.ru^$ctag=user_child
 ||trk.glispa.com^$ctag=user_child
 ||tubemogul.com^$ctag=user_child
 ||turn.com^$ctag=user_child

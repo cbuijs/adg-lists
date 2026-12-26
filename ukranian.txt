@@ -1,5 +1,5 @@
 ! Title: UKRANIAN for CTAG "user_child".
-! Version: 1798175723 (Epoch)
+! Version: 1798262124 (Epoch)
 !
 ! Sources:
 !   https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_23_Ukrainian/filter.txt
@@ -399,6 +399,7 @@
 ||ynlfpyeifc.com^$ctag=user_child
 ||z.cdn.trafficdok.com^$ctag=user_child
 ||zamorokeharu.link^$ctag=user_child
+||zhctrack.net^$ctag=user_child
 ||zhenivalka.link^$ctag=user_child
 ||zlatobryuga.link^$ctag=user_child
 ||zveroboyna.link^$ctag=user_child
