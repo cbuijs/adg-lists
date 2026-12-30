@@ -1,5 +1,5 @@
 ! Title: MOBILE for CTAG "user_child".
-! Version: 1798521316 (Epoch)
+! Version: 1798607718 (Epoch)
 !
 ! Sources:
 !   https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_11_Mobile/filter.txt
@@ -230,6 +230,7 @@
 ||adx-open-service.youku.com^$ctag=user_child
 ||adx-os.bridgeoos.com^$ctag=user_child
 ||adx-sg-req.bridgeoos.com^$ctag=user_child
+||adx.frumdle.com^$ctag=user_child
 ||adxcorp.kr^$ctag=user_child
 ||adz.mobi^$ctag=user_child
 ||adzerk.net^$ctag=user_child
@@ -759,6 +760,7 @@
 ||rtapi.abbi.io^$ctag=user_child
 ||rtb.appbid.com^$ctag=user_child
 ||rtb.nefta.app^$ctag=user_child
+||rtbai.com^$ctag=user_child
 ||rtblab.net^$ctag=user_child
 ||rugfrfji.win^$ctag=user_child
 ||s-adx.op-mobile.opera.com^$ctag=user_child
@@ -808,6 +810,8 @@
 ||ssp-ad.momento.dev^$ctag=user_child
 ||ssp.mediation.trnox.com^$ctag=user_child
 ||ssp.otm-r.com^$ctag=user_child
+||ssp.taxsdk.com^$ctag=user_child
+||ssp.taxsdkgo.com^$ctag=user_child
 ||sspapi-prd.samsungrs.com^$ctag=user_child
 ||startappservice.com^$ctag=user_child
 ||startup-mobile.ap.yandex-net.ru^$ctag=user_child
@@ -839,6 +843,7 @@
 ||tapsense.com^$ctag=user_child
 ||tapulsads.ru^$ctag=user_child
 ||targetspot.com^$ctag=user_child
+||taxssp.com^$ctag=user_child
 ||tbiwtech.com^$ctag=user_child
 ||tc.qzwxrtyk.com^$ctag=user_child
 ||tccbanner.com^$ctag=user_child
