@@ -1,5 +1,5 @@
 ! Title: SPYWARE for CTAG "user_child|user_regurlar".
-! Version: 1798607719 (Epoch)
+! Version: 1798694116 (Epoch)
 !
 ! Sources:
 !   https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt
@@ -3087,6 +3087,7 @@
 ||adcs.mackspw.com^$ctag=user_child|user_regurlar
 ||add.acervodeartes.online^$ctag=user_child|user_regurlar
 ||add.ardoreyewear.co.uk^$ctag=user_child|user_regurlar
+||adddiv.com^$ctag=user_child|user_regurlar
 ||addictedattention.com^$ctag=user_child|user_regurlar
 ||addmoves.com^$ctag=user_child|user_regurlar
 ||addressfriend.com^$ctag=user_child|user_regurlar
@@ -7129,6 +7130,7 @@
 ||ant.prefinery.com^$ctag=user_child|user_regurlar
 ||ant.september.digital^$ctag=user_child|user_regurlar
 ||antblz.mediaworld.it^$ctag=user_child|user_regurlar
+||antcarter.com^$ctag=user_child|user_regurlar
 ||anteater.audioadventuregame.com^$ctag=user_child|user_regurlar
 ||anteater.benborgers.com^$ctag=user_child|user_regurlar
 ||anteater.slyvon.com^$ctag=user_child|user_regurlar
@@ -10667,6 +10669,7 @@
 ||becci.adoreyourskin.co.uk^$ctag=user_child|user_regurlar
 ||bechc.emperacarpet.ro^$ctag=user_child|user_regurlar
 ||bechd.goodnightfox.com^$ctag=user_child|user_regurlar
+||becksted.net^$ctag=user_child|user_regurlar
 ||becomemummy.com^$ctag=user_child|user_regurlar
 ||becool.everydayindustries.com^$ctag=user_child|user_regurlar
 ||bed.bedkingdom.co.uk^$ctag=user_child|user_regurlar
@@ -11199,6 +11202,7 @@
 ||bijouxbee.com^$ctag=user_child|user_regurlar
 ||bike.turbobd.com^$ctag=user_child|user_regurlar
 ||bikeexerciser.com^$ctag=user_child|user_regurlar
+||bikenapped.com^$ctag=user_child|user_regurlar
 ||bikeparade.net^$ctag=user_child|user_regurlar
 ||bikepaws.com^$ctag=user_child|user_regurlar
 ||bikesboard.com^$ctag=user_child|user_regurlar
@@ -12049,6 +12053,7 @@
 ||buycredifence-ss.checkoutera.com^$ctag=user_child|user_regurlar
 ||buydelief-ss.olladeals.com^$ctag=user_child|user_regurlar
 ||buyduro-ss.checkoutera.com^$ctag=user_child|user_regurlar
+||buyerlogy.com^$ctag=user_child|user_regurlar
 ||buyhoppsy-ss.checkoutera.com^$ctag=user_child|user_regurlar
 ||buyinflatopro-ss.checkoutera.com^$ctag=user_child|user_regurlar
 ||buyitagpro-ss.primeshopers.com^$ctag=user_child|user_regurlar
@@ -18059,6 +18064,7 @@
 ||dane.rejtanapark.pl^$ctag=user_child|user_regurlar
 ||dane.scortea.pl^$ctag=user_child|user_regurlar
 ||dane.tymienieckiego33.pl^$ctag=user_child|user_regurlar
+||dangaholiday.com^$ctag=user_child|user_regurlar
 ||dango.cuklink.xyz^$ctag=user_child|user_regurlar
 ||daniel.bartenderlab.com^$ctag=user_child|user_regurlar
 ||dankjbdw.xelvin.com^$ctag=user_child|user_regurlar
@@ -28594,6 +28600,7 @@
 ||esptap.ykshouse.com.tw^$ctag=user_child|user_regurlar
 ||esqjac.costakreuzfahrten.de^$ctag=user_child|user_regurlar
 ||esqxrp.bonprix-fl.be^$ctag=user_child|user_regurlar
+||essaychambers.com^$ctag=user_child|user_regurlar
 ||essaygiants.com^$ctag=user_child|user_regurlar
 ||essayplanet.com^$ctag=user_child|user_regurlar
 ||essayspin.com^$ctag=user_child|user_regurlar
@@ -30566,6 +30573,7 @@
 ||firstbank.fmservice.com^$ctag=user_child|user_regurlar
 ||firstendpoint.com^$ctag=user_child|user_regurlar
 ||firstgb.simplysensitivitychecks.com^$ctag=user_child|user_regurlar
+||firsthoodie.com^$ctag=user_child|user_regurlar
 ||firsthoughtstudios.com^$ctag=user_child|user_regurlar
 ||firstparty.accountable.de^$ctag=user_child|user_regurlar
 ||firstparty.accountable.eu^$ctag=user_child|user_regurlar
@@ -59958,6 +59966,7 @@
 ||matrk.rockymountainpower.net^$ctag=user_child|user_regurlar
 ||mats.medivise.de^$ctag=user_child|user_regurlar
 ||matsubun.matsubun.com^$ctag=user_child|user_regurlar
+||matt.mercadolibre.com.mx^$ctag=user_child|user_regurlar
 ||matters.kuiper-koekange.nl^$ctag=user_child|user_regurlar
 ||matytt.tone.ne.jp^$ctag=user_child|user_regurlar
 ||mauiv.innisfree.com^$ctag=user_child|user_regurlar
@@ -60665,6 +60674,11 @@
 ||meklo.kartina.tv^$ctag=user_child|user_regurlar
 ||meklo.kd-ueberdachung.de^$ctag=user_child|user_regurlar
 ||meklo.reis-alusysteme.de^$ctag=user_child|user_regurlar
+||melidata.mercadolibre.com^$ctag=user_child|user_regurlar
+||melidata.mercadopago.com^$ctag=user_child|user_regurlar
+||melidata.mercadopago.com.mx^$ctag=user_child|user_regurlar
+||melidata.mercadoshops.com.mx^$ctag=user_child|user_regurlar
+||melidata.metroscubicos.com.mx^$ctag=user_child|user_regurlar
 ||mellowhush.com^$ctag=user_child|user_regurlar
 ||melodiouschorus.com^$ctag=user_child|user_regurlar
 ||melodiouscomposition.com^$ctag=user_child|user_regurlar
@@ -65298,6 +65312,7 @@
 ||mssdk.bytedance.com^$ctag=user_child|user_regurlar
 ||mssdk.tiktokw.us^$ctag=user_child|user_regurlar
 ||mssdk16-normal-us-ttp.capcutapi.us^$ctag=user_child|user_regurlar
+||mssevents.mercadolibre.com.mx^$ctag=user_child|user_regurlar
 ||mst.physiotherapie-mobili.de^$ctag=user_child|user_regurlar
 ||mst.rnd.de^$ctag=user_child|user_regurlar
 ||mstat.acestream.net^$ctag=user_child|user_regurlar
@@ -115351,6 +115366,7 @@
 ||thrive.berlowrahman.scot^$ctag=user_child|user_regurlar
 ||thrive.metagenics.com^$ctag=user_child|user_regurlar
 ||thrivingmarketplace.com^$ctag=user_child|user_regurlar
+||thrownstone.net^$ctag=user_child|user_regurlar
 ||ths.schoenblick.com^$ctag=user_child|user_regurlar
 ||thsnvv.hollywoodschaukel-paradies.de^$ctag=user_child|user_regurlar
 ||thtel.phlur.com^$ctag=user_child|user_regurlar
@@ -122314,6 +122330,7 @@
 ||twb.wochtla-buam.com^$ctag=user_child|user_regurlar
 ||twc.trishwarecoaching.com^$ctag=user_child|user_regurlar
 ||twcdgc.opodo.ch^$ctag=user_child|user_regurlar
+||tweetbuddy.com^$ctag=user_child|user_regurlar
 ||twelvedawn.com^$ctag=user_child|user_regurlar
 ||twentyerr.com^$ctag=user_child|user_regurlar
 ||tweurx.baltic.se^$ctag=user_child|user_regurlar
